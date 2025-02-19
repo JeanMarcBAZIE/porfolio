@@ -6,13 +6,14 @@
     <title>Mon Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
+    <script src="script.js" defer></script>   
 </head>
 <body>
     <nav id="desktop-nav">
         <div class="logo">Jean Marc BAZIE</div>
         <div>
             <ul class="nav-links">
-                <li><a href="# about">A Propos</a></li>
+                <li><a href="# about">A Propos</a></li> 
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -35,6 +36,31 @@
             </div>
         </div>
     </nav>
-    <script src="script.js"></script>   
+    <section id="profile">
+        <div class="section_pic-container">
+            <img src="./assets/Photo-jm.png" alt="Jean Marc BAZIE photo de profile">
+        </div>
+        <div class="section_text">
+            <p class="section_text_p1">Bonjour, Je suis</p>
+            <h1 class="title">Jean Marc BAZIE</h1>
+            <p class="section_text_p2">Expert en Bases de Données Climatologiques/Intelligence Artificielle</p>
+            <div class="btn-container">
+                <button class="btn btn-color-2" onclick="window.open('./assets/resume_Jean_Marc_BAZIE.pdf')">
+                    Telecharger CV
+                </button>
+                <button class="btn btn-color-1" onclick="location.href=('./#contact')">
+                    Contact Info
+                </button>
+            </div>
+            <div id="social-container">
+                <img src="./assets/linkedin.png" alt="Mon profil LinkedIn"
+                class="icon" onclick="location.href='https://linkedin.com'">
+                <img src="./assets/github.png" alt="Mon profil GitHub"
+                class="icon" onclick="location.href='https://github.com/JeanMarcBAZIE?tab=repositories'">
+            </div>
+            
+
+        </div>
+    </section>
 </body>
 </html>
