@@ -1,390 +1,132 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"  />
-    <title>Mon Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-    <script src="script.js" defer></script>   
-</head>
-<body>
-    <nav id="desktop-nav">
-        <div class="logo">Jean Marc BAZIE</div>
-        <div>
-            <ul class="nav-links">
-                <li><a href="#about">A Propos</a></li> 
-                <li><a href="#experience">Compétences</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
-    <nav id="hamburger-nav">
-        <div class="logo">Jean Marc BAZIE</div>
-        <div id="hamburger-menu">
-            <div class="hamburger-icon" onclick="toggleMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <div class="menu-links">
-                <li><a href="#about" onclick="toggleMenu()">A Propos</a></li>
-                <li><a href="#Compétences" onclick="toggleMenu()">Experience</a></li>
-                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>  
-            </div>
-        </div>
-    </nav>
-    <section id="profile">
-        <div class="section_pic-container">
-            <img src="./assets/Photo-jm.png" alt="Jean Marc BAZIE photo de profile">
-        </div>
-        <div class="section_text">
-            <p class="section_text_p1">Bonjour, Je suis</p>
-            <h1 class="title">Jean Marc BAZIE</h1>
-            <p class="section_text_p2">Expert en Bases de Données Climatologiques/Data Analyste</p>
-            <div class="btn-container">
-                <button class="btn btn-color-2" onclick="window.open('./assets/resume_Jean_Marc_BAZIE.pdf')">
-                    Telecharger CV
-                </button>
-                <button class="btn btn-color-1" onclick="location.href=('./#contact')">
-                    Contact Info
-                </button>
-            </div>
-            <div id="social-container">
-                <img src="./assets/linkedin.png" alt="Mon profil LinkedIn"
-                class="icon" onclick="location.href='https://linkedin.com'"/>
-                <img src="./assets/github.png" alt="Mon profil GitHub"
-                class="icon" onclick="location.href='https://github.com/JeanMarcBAZIE?tab=repositories'"/>
-            </div>
-            
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jean Marc BAZIE | Climate Data & BI Analyst</title>
 
-        </div>
-    </section>
-    <section id="about">
-        <p class="section_text_p1">Get To Know More</p>
-        <h1 class="title">A Propos de Moi</h1>
-        <div class="section-container">
-            <div class="section__pic-container">
-                <img src="./assets/about-pic.png" 
-                alt="Profile picture"
-                class="about-pic"
-                />
-            </div>
-            <div class="about-details-container">
-                <div class="about-containers">
-                    <div class="details-container">
-                        <img 
-                        src="./assets/experience.png" 
-                        alt="Experience icon"
-                        class="icon"
-                        />
-                        <h3>Experience</h3>
-                        <p>20+ Ans <br>Bases de Données Climatologiques</p>
-                        <p>5+ Ans <br>Data Scientist</p>
-                    </div>
-                    <div class="details-container">
-                        <img 
-                        src="./assets/education.png" 
-                        alt="Education icon"
-                        class="icon"
-                        />
-                        <h3>Education</h3>
-                        <p>DUT en Agrométéorologie<br>Master en Fouilles de Données et IA <br>Oracle Certification Professionnel Generative IA <br>Certification Oracle Database SQL Associate</p>
-                    </div>
-                </div>
-                <div class="text-container">
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vero unde similique explicabo. Rem quae molestias earum velit est aut quaerat illum, ut eos veniam error aliquid? Alias qui voluptatem beatae.
-                    </p>
-                </div>
-            </div>
-        </div>
-        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'">
-    </section>
-    <section id="experience">
-        <p class="section_text_p1">Explore My</p>
-        <h1 class="title">Compétences</h1>
-        <div class="experience-details-container">
-            <div class="about-containers">
-                <div class="details-container">
-                    <h2 class="experience-sub-title">Bases de Données Climatologiques<br></h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>CLIDATA</h3>
-                                <p>Expert</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>CLIMSOFT</h3>
-                                <p>Expert</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>MCH</h3>
-                                <p>Intermédiaire</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>CLIMBASE</h3>
-                                <p>Expert</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-                <div class="details-container">
-                    <h2 class="experience-sub-title">Programmation<br></h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Python</h3>
-                                <p>Expert</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>SQL</h3>
-                                <p>Expert</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>C++</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Java</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Java</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Bash</h3>
-                                <p>Intermédiaire</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="experience-details-container">
-            <div class="about-containers">
-                <div class="details-container">
-                    <h2 class="experience-sub-title">Data Scientist<br></h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Pandas</h3>
-                                <p>Expert</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Matplotlib</h3>
-                                <p>Expert</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Tensorflow</h3>
-                                <p>Expert</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Pytorch</h3>
-                                <p>Intermédiaire</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Scikit-Learn</h3>
-                                <p>Expert</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Spark</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-                <div class="details-container">
-                    <h2 class="experience-sub-title">Autres<br></h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>Django (HTML/CSS)</h3>
-                                <p>Intermédiaire</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience icon"
-                            class="icon"
-                            >
-                            <div>
-                                <h3>HPC (Ansible)</h3>
-                                <p>Intermédiaire</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="projects">
-        <p class="section_text_p1">Browse My Recent</p>
-        <h1 class="title">Projects</h1>
-        <div class="experience-details-container">
-            <div class="about-containers">
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img src="./assets/obesite_I.jpg" alt="Project 1" class="project-img">
-                </div>
-                <h2 class="experience-sub-title project-title">Prédiction de l'Obésité - Machine Learning</h2>
-                <div class="btn-container">
-                    <button class="btn btn-color-2 project-btn"
-                    onclick="location.href='https://github.com/JeanMarcBAZIE/obesity_prediction'">Github</button>
-                    <button class="btn btn-color-2 project-btn"
-                    onclick="location.href='https://github.com/JeanMarcBAZIE/obesity_prediction'">Live Demo</button>
-                </div>
-            </div>
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img src="./assets/card_fraude.jpg" alt="Project 2" class="project-img">
-                </div>
-                <h2 class="experience-sub-title project-title">Détection de Fraude sur Cartes de Crédit</h2>
-                <div class="btn-container">
-                    <button class="btn btn-color-2 project-btn"
-                    onclick="location.href='https://github.com/JeanMarcBAZIE/MACHINE_LEARNING'">Github</button>
-                    <button class="btn btn-color-2 project-btn"
-                    onclick="location.href='https://github.com/JeanMarcBAZIE/MACHINE_LEARNING'">Live Demo</button>
-                </div>
-            </div>
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img src="./assets/project-3.png" alt="Project 3" class="project-img">
-                </div>
-                <h2 class="experience-sub-title project-title">Project III</h2>
-                <div class="btn-container">
-                    <button class="btn btn-color-2 project-btn"
-                    onclick="location.href='https://github.com/JeanMarcBAZIE/obesity_prediction'">Github</button>
-                    <button class="btn btn-color-2 project-btn"
-                    onclick="location.href='https://github.com/JeanMarcBAZIE/obesity_prediction'">Live Demo</button>
-                </div>
-            </div>
-        </div>
-        </div>
-        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'">
-    </section>
-    <section id="contact">
-        <p class="section_text_p1">Rentrons en Contact</p>
-        <h1 class="title">Contactez moi</h1>
-        <div class="contact-info-upper-container">
-            <div class="contact-info-container">
-                <img src="./assets/email.png" alt="Email icon" class="icon contact-icon">
-                <p><a href="mailto:jmcontact7@hotmail.com">jmcontact7@hotmail.com</a></p>
-            </div>
-            <div class="contact-info-container">
-                <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon">
-                <p><a href="https://www.linkedin.com">LinkedIn</a></p>
-            </div>
-        </div>
-    </section>
-    <footer>
-        <nav>
-            <div class="nav-lins-container">
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#experience">Compétences</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-    </footer>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">Jean Marc BAZIE</div>
+  <ul class="nav-links">
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#impact">Impact</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-content-wrapper">
+
+    <div class="hero-text">
+      <h1>Climate Data & Business Intelligence Analyst</h1>
+      <p>
+        20+ ans d'expertise en systèmes climatologiques et en aide à la décision stratégique.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn primary">Me contacter</a>
+        <a href="./assets/resume_Jean_Marc_BAZIE.pdf" class="btn secondary">Télécharger CV</a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <img src="./assets/photo-hero.jpg" alt="Jean Marc BAZIE">
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>À propos</h2>
+
+  <div class="about-wrapper">
+
+    <div class="glass-card about-text">
+      Je suis expert en systèmes de données climatologiques avec plus de 20 ans d’expérience.
+      J’allie gestion de bases nationales, Machine Learning et Business Intelligence pour
+      transformer des données complexes en indicateurs stratégiques fiables.
+    </div>
+
+    <div class="about-photo">
+      <img src="./assets/photo-about.jpg" alt="Jean Marc BAZIE en situation professionnelle">
+    </div>
+
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>Education & Certifications</h2>
+  <div class="card-grid">
+    <div class="card">Master Fouilles de Données & IA</div>
+    <div class="card">DUT Agrométéorologie</div>
+    <div class="card">Oracle SQL Associate</div>
+    <div class="card">Oracle Generative AI</div>
+    <div class="card">Python Associate</div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="expertise">
+  <h2>Expertise</h2>
+  <div class="card-grid">
+    <div class="card">Climate Data Systems<br>CLIDATA, CLIMSOFT</div>
+    <div class="card">Machine Learning<br>Scikit-Learn, TensorFlow</div>
+    <div class="card">Database<br>Oracle, PostgreSQL</div>
+    <div class="card">Business Intelligence<br>Power BI</div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+  <h2>Impact</h2>
+  <div class="glass-card">
+    ✔ Modernisation des bases climatologiques nationales<br>
+    ✔ Automatisation ingestion stations météo<br>
+    ✔ Modélisation prédictive sécheresse – Sahel<br>
+    ✔ Amélioration qualité & fiabilité des données
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projets</h2>
+  <div class="card-grid">
+    <div class="card">
+      Prédiction Obésité<br>
+      <a href="https://github.com/JeanMarcBAZIE/obesity_prediction" target="_blank">Voir projet</a>
+    </div>
+    <div class="card">
+      Détection Fraude<br>
+      <a href="https://github.com/JeanMarcBAZIE/MACHINE_LEARNING" target="_blank">Voir projet</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="glass-card">
+    Email : jmcontact7@hotmail.com <br>
+    GitHub : github.com/JeanMarcBAZIE
+  </div>
+</section>
+
+<footer>
+  © 2026 Jean Marc BAZIE
+</footer>
+
 </body>
 </html>
